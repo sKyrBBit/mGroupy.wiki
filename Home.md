@@ -18,11 +18,11 @@ mGroupy is a interpreter based on [PureLisp](https://github.com/sKyrBBit/mGroupy
 - lambda (SYMBOL..) a ->
 - define SYMBOL lambda ->
 ## evaluate
-Number
-  double value => Atom_new(value)
-Nil
-  => Atom_new(NAN)
-List
-  List list => Tuple_new(List_left(list), List_right(list))
-Symbol
-  char value[] => Symbol_new(value)
+Number  
+  double value => Atom_new(value)  
+Nil  
+  => Atom_new(NAN)  
+List  
+  List list => Tuple_new(List_left(list), List_right(list))  
+Symbol  
+  char value[] => Symbol_new(value)  

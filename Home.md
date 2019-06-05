@@ -65,3 +65,11 @@ List
   List list => Tuple_new(List_left(list), List_right(list))  
 Symbol  
   char value[] => Symbol_new(value)  
+# contents
+```
+public static void main(String args[]){  
+    new Interpreter.read();  
+                   .Interpret();  
+                   .write();  
+}  
+```

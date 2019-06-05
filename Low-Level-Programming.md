@@ -18,4 +18,8 @@ assembly instruction like
 ```assembly  
 $JMP 0x600  
 ```  
-## Struct  
+## Vector  
+continuous-memory vector  
+```  
+Vector vector := [Number] x y [String] s t u  
+```  

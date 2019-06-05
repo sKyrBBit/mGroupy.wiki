@@ -66,7 +66,7 @@ List
 Symbol  
   char value[] => Symbol_new(value)  
 # contents
-```
+```java
 public static void main(String args[]){  
     new Interpreter.read();  
                    .Interpret();  

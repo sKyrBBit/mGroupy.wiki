@@ -14,7 +14,7 @@ address_of : T->Address
 value_of : Address->T  
 ```  
 ## Instruction  
-assembly instruction like  
+assembly instruction  
 ```assembly  
 $JMP 0x600  
 ```  

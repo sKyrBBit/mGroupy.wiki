@@ -21,5 +21,6 @@ $JMP 0x600
 ## Vector  
 continuous-memory vector  
 ```  
-Vector vector := [Number] x y [String] s t u  
+Vector vector
+:= [Number] x y [String] s t u  
 ```  

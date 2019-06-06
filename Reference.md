@@ -1,3 +1,4 @@
+# introduction
 This is the primary reference for the mGroupy programming language. It provides three kinds of material:
 
 - Chapters that informally describe each language construct and their use.

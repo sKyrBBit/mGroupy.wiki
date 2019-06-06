@@ -18,6 +18,7 @@ assembly instruction
 ```assembly  
 $JMP 0x600  
 ```  
+`execute : Instruction->Error`
 ## Vector  
 continuous-memory vector  
 ```  

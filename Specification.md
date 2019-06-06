@@ -5,3 +5,5 @@
 - group  
 `List list := [1 2 3]`  
 `Array array := [1 2 3]`  
+- objective  
+- functional  

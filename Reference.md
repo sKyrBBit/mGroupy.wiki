@@ -3,11 +3,11 @@ This is the primary reference for the mGroupy programming language. It provides 
 - Chapters that informally describe each language construct and their use.
 - Chapters that informally describe the memory model, concurrency model, runtime services, linkage model and debugging facilities.
 - Appendix chapters providing rationale and references to languages that influenced the design.
-> Warning: This book is 
-> incomplete. Documenting
-> everything takes a while. See
-> the GitHub issues for what is
-> not documented in this book.
+> Warning: This is incomplete.
+> Documenting everything takes a
+> while. See the GitHub issues
+> for what is not documented in
+> this.
 
 # policy
 `simple and friendly`

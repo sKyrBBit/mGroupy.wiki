@@ -1,3 +1,11 @@
+# Contents
+- Introduction
+- Policy
+- Notation
+- Chapter 1: Lexical Analyzer
+- Chapter 2: Parser
+- Chapter 3: LLVM
+- Chapter 4: Data
 # Introduction
 This is the primary reference for the mGroupy programming language. It provides three kinds of material:
 
@@ -9,14 +17,6 @@ This is the primary reference for the mGroupy programming language. It provides 
 > while. See the GitHub issues
 > for what is not documented in
 > this.
-# Contents
-- Introduction
-- Policy
-- Notation
-- Chapter 1: Lexical Analyzer
-- Chapter 2: Parser
-- Chapter 3: LLVM
-- Chapter 4: Data
 # Policy
 `simple and friendly`
 ## simple

@@ -15,7 +15,7 @@ Documentation Comment
 | Boolean     | `True`  `False` |
 | Character   | `'A'`           |
 | String      | `"Hello"`       |
-| =>          | `x->x*x`        |
+| =>          | `x->x*x`  `2*`  |
 | Group       | `[1 2 3]`       |
 | Namespace   | `{nil := []}`   |
 | Enumeration | `Number, Number` |

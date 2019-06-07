@@ -1,9 +1,11 @@
 # flex
 ```lex:flex.l
-// head
+// head(C)
 ..
 %%
+// body(lex)
+..
 %%
-// body
+// body(C)
 ..
 ```

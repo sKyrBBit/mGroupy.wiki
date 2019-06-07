@@ -1,9 +1,11 @@
 Welcome to the mGroupy wiki!
+# official links
+[twitter]()
+[gitter](https://gitter.im/groupylang/jp_forum)
 # summary
 mGroupy is a interpreter based on [PureLisp](https://github.com/sKyrBBit/mGroupy/wiki#pure-lisp).  
 It supports Objective, Functional, [Low-Level](https://github.com/sKyrBBit/mGroupy/wiki/Low-Level-Programming).  
-still under design stage.  
-[gitter](https://gitter.im/groupylang/jp_forum)  
+still under design stage.    
 # analysis
 ## lex(flex)
 lexical analysis  

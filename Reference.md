@@ -1,15 +1,13 @@
 # Contents
-| Chapter | Title         | 
-|:-:|:-:|
-| 0 |
-[Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
-[Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy) |
-Notation
-|
-| 1    | Lexical Analyzer |
-| 2    | Parser |
-| 3    | LLVM |
-| 4    | Data |
+| Chapter | Ckause | Title |
+|:-:|:-:|:-:|
+| 0 | 0 | [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction) |
+| 0 | 1 | [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
+| 0 | 2 | Notation |
+| 1 | - | Lexical Analyzer |
+| 2 | - |Parser |
+| 3 | - | LLVM |
+| 4 | - | Data |
 # Introduction
 This is the primary reference for the mGroupy programming language. It provides three kinds of material:
 

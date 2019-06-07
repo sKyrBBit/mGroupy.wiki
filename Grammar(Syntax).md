@@ -7,7 +7,7 @@
 - =>(Function) `x->x*x`
 - Group        `[1 2 3]`
 - Namespace    `{nil := []}`
-- Enum         `Number, Number`
+- Enumeration  `Number, Number`
 # Data(Variable)
 In mGroupy, almost everything can be used as (primary) data.
 ```

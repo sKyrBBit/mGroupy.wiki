@@ -12,6 +12,7 @@ Documentation Comment
 | Type        | Example         | 
 |:-----------:|:---------------:|
 | Number      | `5.0`   `100`    |
+| Boolean     | `True`  `False` |
 | Character   | `'A'`           |
 | String      | `"Hello"`       |
 | =>          | `x->x*x`        |

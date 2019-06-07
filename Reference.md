@@ -23,6 +23,11 @@ This is the primary reference for the mGroupy programming language. It provides 
 `simple and friendly`
 ## simple
 ## friendly
+# Naming Rules
+| kind | case |
+|::|::|
+| ClassName | CamelCase |
+| others | snake_case |
 # Specification
 we put links for you who want to know details
 - static namespace  

@@ -2,9 +2,9 @@
 | Chapter | Title         | 
 |:-:|:-:|
 | 0 |
-- [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
-- [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy) |
-- Notation
+[Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
+[Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy) |
+Notation
 |
 | 1    | Lexical Analyzer |
 | 2    | Parser |

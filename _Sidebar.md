@@ -1,3 +1,5 @@
+# Home
+- [Home](https://github.com/sKyrBBit/mGroupy/wiki/Home)
 # Reference
 - [Reference](https://github.com/sKyrBBit/mGroupy/wiki/Reference)
   - [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)

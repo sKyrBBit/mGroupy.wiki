@@ -9,6 +9,8 @@
   - Identifiers
   - Literals
 - [Parser](https://github.com/sKyrBBit/mGroupy/wiki/Parser)
+  - Operators
+  - Basic Expresaions
 - LLVM
 - Macros
 - [Data](https://github.com/sKyrBBit/mGroupy/wiki/Grammar(Syntax))

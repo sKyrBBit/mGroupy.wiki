@@ -11,7 +11,7 @@ Documentation Comment
 # Literal
 | Type        | Example         | 
 |:-----------:|:---------------:|
-| Number      | `5.0`   `-100`   |
+| Number      | `3.14`   `-100`  |
 | Boolean     | `True`  `False` |
 | Character   | `'A'`           |
 | String      | `"Hello"`       |

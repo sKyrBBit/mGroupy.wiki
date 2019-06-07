@@ -26,4 +26,5 @@ we put links for you who want to know details
 - objective  
 - functional  
 - low-level  
-# 
+# Lifetime
+# Ownership

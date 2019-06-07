@@ -1,5 +1,13 @@
 # Comment
 `# TODO optimize`
+# Literal
+- Number       `100 5.0 `
+- Character    `'A'`
+- String       `"Hello World"`
+- =>(Function) `x->x*x`
+- Group        `[1 2 3]`
+- Namespace    `{nil := []}`
+- Enum         `Number, Number`
 # Data(Variable)
 In mGroupy, almost everything can be used as (primary) data.
 ```

@@ -6,4 +6,4 @@
 - [Lexical Analyzer](https://github.com/sKyrBBit/mGroupy/wiki/Lexical-Analyzer)
 - [Parser](https://github.com/sKyrBBit/mGroupy/wiki/Parser)
 - LLVM
-- Data
+- [Data](https://github.com/sKyrBBit/mGroupy/wiki/Grammar(Syntax))

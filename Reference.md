@@ -1,4 +1,4 @@
-# introduction
+# Introduction
 This is the primary reference for the mGroupy programming language. It provides three kinds of material:
 
 - Chapters that informally describe each language construct and their use.
@@ -9,12 +9,19 @@ This is the primary reference for the mGroupy programming language. It provides 
 > while. See the GitHub issues
 > for what is not documented in
 > this.
-
-# policy
+# Contents
+- Introduction
+- Policy
+- Notation
+- Chapter 1: Lexical Analyzer
+- Chapter 2: Parser
+- Chapter 3: LLVM
+- Chapter 4: Data
+# Policy
 `simple and friendly`
 ## simple
 ## friendly
-# specification
+# Specification
 we put links for you who want to know details
 - static namespace  
 `{ number := 100 }`  

@@ -1,6 +1,6 @@
 # Contents
 - [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
-- Policy
+- [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
 - Notation
 - Chapter 1: Lexical Analyzer
 - Chapter 2: Parser

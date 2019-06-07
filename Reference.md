@@ -1,5 +1,5 @@
 # Contents
-- Introduction
+- [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
 - Policy
 - Notation
 - Chapter 1: Lexical Analyzer

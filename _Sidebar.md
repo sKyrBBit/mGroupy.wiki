@@ -1,4 +1,4 @@
-- Reference
+- [Reference](https://github.com/sKyrBBit/mGroupy/wiki/Reference)
   - [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction)
   - [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
   - Notation

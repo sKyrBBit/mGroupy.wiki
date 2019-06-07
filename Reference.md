@@ -1,9 +1,9 @@
 # Contents
-| Chapter | Ckause | Title |
+| Chapter | Clause | Title |
 |:-:|:-:|:-:|
-| 0 | 0 | [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction) |
-| 0 | 1 | [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
-| 0 | 2 | Notation |
+| - | 0 | [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction) |
+| - | 1 | [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
+| - | 2 | Notation |
 | 1 | - | Lexical Analyzer |
 | 2 | - | Parser |
 | 3 | - | LLVM |

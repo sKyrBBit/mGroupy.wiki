@@ -4,6 +4,11 @@
   - [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
   - Notation
 - [Lexical Analyzer](https://github.com/sKyrBBit/mGroupy/wiki/Lexical-Analyzer)
+  - Comments
+  - Keywords
+  - Identifiers
+  - Literals
 - [Parser](https://github.com/sKyrBBit/mGroupy/wiki/Parser)
 - LLVM
+- Macros
 - [Data](https://github.com/sKyrBBit/mGroupy/wiki/Grammar(Syntax))

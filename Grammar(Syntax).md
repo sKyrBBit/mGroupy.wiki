@@ -11,7 +11,7 @@ Documentation Comment
 # Literal
 | Type        | Example         | 
 |:-----------:|:---------------:|
-| Number      | `5.0 ` `100`    |
+| Number      | `5.0 `a `100`    |
 | Character   | `'A'`           |
 | String      | `"Hello"`       |
 | =>          | `x->x*x`        |

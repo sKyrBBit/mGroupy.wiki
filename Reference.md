@@ -25,7 +25,7 @@ This is the primary reference for the mGroupy programming language. It provides 
 ## friendly
 # Naming Rules
 | kind | case |
-|::|::|
+|:-:|:-:|
 | ClassName | CamelCase |
 | others | snake_case |
 # Specification

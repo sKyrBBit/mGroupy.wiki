@@ -28,3 +28,10 @@ let c := [1 2 3]
 let d := {a := [9 8 7 6 5]}
 let e := Number, Number
 ```
+# Basic Expression
+## match
+if | switch
+## loop
+for | while
+## rescue
+try | catch | finally

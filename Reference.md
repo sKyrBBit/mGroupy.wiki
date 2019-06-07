@@ -1,5 +1,5 @@
 # Contents
-| Chapter | Example         | 
+| Chapter | Title         | 
 |:-:|:-:|
 | 0-0 | [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction) |
 | 0-1 | [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy) |

@@ -4,8 +4,8 @@
 | - | 0 | [Introduction](https://github.com/sKyrBBit/mGroupy/wiki/Reference#introduction) |
 | - | 1 | [Policy](https://github.com/sKyrBBit/mGroupy/wiki/Reference#policy)
 | - | 2 | Notation |
-| 1 | - | Lexical Analyzer |
-| 2 | - | Parser |
+| 1 | - | [Lexical Analyzer](https://github.com/sKyrBBit/mGroupy/wiki/Lexical-Analyzer) |
+| 2 | - | [Parser]() |
 | 3 | - | LLVM |
 | 4 | - | Data |
 # Introduction

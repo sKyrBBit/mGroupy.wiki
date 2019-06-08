@@ -1,5 +1,5 @@
 [previous](https://github.com/sKyrBBit/mGroupy/wiki/Reference)
-[next]()
+[next](https://github.com/sKyrBBit/mGroupy/wiki/Parser)
 # flex
 ```lex:flex.l
 // head(C)

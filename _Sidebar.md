@@ -16,5 +16,11 @@
   - Operators
   - Basic Expresaions
 - LLVM
+- Library
+  - Math
+  - Collection
+  - PatternMatch
+  - IO
+  - Error
 - Macros
 - [Data](https://github.com/sKyrBBit/mGroupy/wiki/Grammar(Syntax))
